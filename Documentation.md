@@ -21,4 +21,3 @@
 | PlayfabChatSystem | Details |
 | AgoraRTCSystem | Details |
 
-## type of Import format
