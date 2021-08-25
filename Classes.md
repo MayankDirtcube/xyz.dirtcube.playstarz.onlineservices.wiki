@@ -1,6 +1,10 @@
+
+
+# Classes
+
 ## OnlineServiceSystem
-Public Variables
-|Variable|  Description|
+Properties
+|Properties|  Description1|
 |--|--|
 |  |  |
 
@@ -9,8 +13,9 @@ Public Functions
 |--|--|
 |  |  |
 ## PlayfabLoginSystem
-Public Variables
-|Variable|  Description|
+
+Properties
+|Properties|  Description1|
 |--|--|
 |  |  |
 
@@ -19,28 +24,31 @@ Public Functions
 |--|--|
 |  |  |
 ## PlayfabLeaderBoard
-Public Variables
-|Variable|  Description|
+
+Properties
+|Properties|  Description1|
 |--|--|
 |  |  |
 
-Public Functions
+Functions
 |Function|  Description|
 |--|--|
 |  |  | 
 ## PlayfabFriendSystem
-Public Variables
-|Variable|  Description|
+
+Properties
+|Properties|  Description1|
 |--|--|
 |  |  |
 
-Public Functions
+Functions
 |Function|  Description|
 |--|--|
 |  |  |
 ## PlayfabChatSystem
-Public Variables
-|Variable|  Description|
+
+Properties
+|Properties|  Description1|
 |--|--|
 |  |  |
 
@@ -49,8 +57,8 @@ Public Functions
 |--|--|
 |  |  |
 ## AgoraRTCSystem
-Public Variables
-|Variable|  Description|
+Properties
+|Properties|  Description1|
 |--|--|
 |  |  |
 
